@@ -38,6 +38,7 @@ p,.summary{color:var(--muted);margin-top:16px}
 .primary:hover{background:#cebfff;color:#100c1d}
 .primary span{font:22px/1 Arial}
 .art{position:relative;aspect-ratio:1.12}
+.headshot{position:absolute;left:51%;top:50%;transform:translate(-50%,-50%);width:65%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 35%;border-radius:50%;border:3px solid #bdb2ff;box-shadow:0 0 35px #7455ff80}
 canvas{width:130%;position:absolute;top:50%;left:51%;transform:translate(-50%,-50%);aspect-ratio:1}
 #motion,dialog button{border-radius:50%;border:1px solid #ffffff36;width:38px;height:38px;position:absolute;bottom:0;right:0;color:#dad7ef;background:#111123}
 #motion:hover,dialog button:hover{border-color:white}
@@ -65,6 +66,12 @@ strong{font-weight:500}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{background:#141522;color:#d6d7eb;padding:6px 12px;font-size:14px;border-radius:8px;border:1px solid #292a38}
 .bio img{width:100%;height:auto;border-radius:20px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.gallery a{overflow:hidden;border-radius:18px;cursor:zoom-in}
+.gallery img{display:block;width:100%;height:auto;transition:transform .4s}
+.gallery a:hover img{transform:scale(1.04)}
+#contact .contact-links{flex-wrap:wrap}
+#contact .contact-links a{display:flex;font-size:16px;letter-spacing:normal}
 .bio p:first-child{margin:0 0 26px}
 #contact a{display:block;width:fit-content;font-size:clamp(17px,3vw,36px);letter-spacing:-.035em}
 #contact a+a,footer{font-size:16px;color:var(--muted)}
@@ -108,7 +115,10 @@ h1{font-size:clamp(64px,17vw,100px);margin:20px 0}
 .btn{font-size:14px;gap:8px;padding:11px 15px}
 section{padding:54px 0}
 article,.bio{grid-template-columns:1fr;gap:18px;padding:22px 0}
-.bio img{width:min(75%,285px)}
+.bio img{width:min(100%,440px)}
+.gallery{grid-template-columns:1fr 1fr;gap:10px}
+.gallery a:first-child{grid-column:1/-1}
+.gallery a:first-child img{aspect-ratio:1.2;object-fit:cover;object-position:50% 68%}
 footer{font-size:14px}
 }
 @media(max-width:620px){#cards{grid-template-columns:1fr}}
